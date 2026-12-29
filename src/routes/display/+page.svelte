@@ -175,6 +175,18 @@
 		--next: min(3.2dvh, 2.2vw);
 		min-width: 0;
 	}
+	/* Two matching boxes, spaced and labelled to be read from across the room.
+	   The long selectors outrank the themes' own box rules. */
+	main .timer :global(.face .blinds) {
+		gap: 4vw;
+	}
+	main .timer :global(.face .blinds > div) {
+		flex: 1 1 0;
+		max-width: calc(var(--blind) * 3.2);
+	}
+	main .timer :global(.face .blinds .eyebrow) {
+		font-size: calc(var(--blind) * 0.22);
+	}
 	aside {
 		display: flex;
 		flex-direction: column;
